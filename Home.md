@@ -12,6 +12,8 @@ A blockchain stack could improve co-operation at international level and across 
 
 A user friendly UI can also help overburdened personnel do the data entry faster and with fewer errors.
 
+See https://results.network
+
 # Related News
 
 * [WHO announces they want to co-ordinate trials on Covid-19](https://www.who.int/dg/speeches/detail/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---18-march-2020).
