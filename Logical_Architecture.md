@@ -1,5 +1,3 @@
-# Logical Architecture
-(this section is a stub)
 
 ![image](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Clinical_Trial_blockchain_logical_Architecture.png/800px-Clinical_Trial_blockchain_logical_Architecture.png)
 

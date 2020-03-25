@@ -1,4 +1,4 @@
-# Proof of Concept
+# Apps
 
 ## Editor Application
 * API + Website + Mobile App
