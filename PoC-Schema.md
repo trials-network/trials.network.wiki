@@ -1,4 +1,4 @@
-# Schema
+# Observations
 (Group, ShortName, Name, NumberFormat,  NormalRange, RedRange, MaxRange, Unit)
 TODO: normal-range/max-range should be per age group/cohort 
 
